@@ -1,4 +1,3 @@
-# TODO at deploy: replace placeholder domain with the real domain
 User-agent: *
 Allow: /
-Sitemap: https://simmerandprep.example/sitemap.xml
+Sitemap: https://techlumenhq.github.io/simmer-prep/sitemap.xml
