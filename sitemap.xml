@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO at deploy: replace placeholder domain https://simmerandprep.example with the real domain -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://simmerandprep.example/index.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/about.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/contact.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/privacy.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/disclosure.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/sheet-pan-garlic-chicken-broccoli.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/turkey-cabbage-skillet.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/slow-cooker-chicken-burrito-bowls.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/greek-yogurt-chicken-salad-meal-prep.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/cottage-cheese-egg-bake-cups.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/salmon-asparagus-sheet-pan.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/ground-turkey-sweet-potato-skillet.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/white-bean-tuna-protein-salad.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/chicken-shawarma-meal-prep-bowls.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/red-lentil-chicken-soup.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/air-fryer-chicken-thighs-cabbage-slaw.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://simmerandprep.example/recipes/overnight-oats-3-high-protein-ways.html</loc><lastmod>2026-12-22</lastmod></url>
+</urlset>
